@@ -4,8 +4,6 @@
 
 Ava answers renter calls by phone or from a button on the website. She searches the listings, checks whether the caller fits, books a viewing and saves the lead. Every call lands in a dashboard with its recording, transcript and summary.
 
-**Live:** https://rentvoice.twinstackstudio.com
-
 ![How RentVoice works: caller → Vapi → n8n workflows → PostgreSQL and follow-ups](./assets/rentvoice-howitworks.png)
 
 ## What it does
@@ -41,6 +39,6 @@ HarborKey Rentals and its listings are fictional.
 
 ## Source code
 
-The source code and workflows are private. This repository shows what the system does and how it is built. I'm happy to walk through the design in an interview.
+The code and n8n workflows live in a private repository. If you are hiring and want to see them, email me and I will walk you through them on a call.
 
 © 2026 Wasil Nadeem. All rights reserved.
