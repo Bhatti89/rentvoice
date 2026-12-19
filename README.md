@@ -37,8 +37,20 @@ Vapi · Deepgram · GPT-4.1 mini · n8n · Webhooks · PostgreSQL · Python · R
 
 HarborKey Rentals and its listings are fictional.
 
-## Source code
+## What's in this repository
 
-The code and n8n workflows live in a private repository. If you are hiring and want to see them, email me and I will walk you through them on a call.
+The backend logic: the database and the SQL functions behind the agent's tools, the code that builds the n8n workflows, and the Vapi setup.
+
+| File | What it does |
+| --- | --- |
+| `db/schema.sql` | Listings, viewing slots, leads, calls and bookings, plus slot search and lead scoring |
+| `db/tools.sql` | The SQL functions behind each tool the agent calls: search, details, free slots, save lead, book, save call |
+| `db/v2.sql` | Video tours, lead source, safe casts, and a lead fallback from the call analysis |
+| `workflows/build.py` | Builds the n8n workflows in code and pushes them to n8n: create or update by name, then activate |
+| `vapi/setup.py` | Creates the Vapi tools and the assistant (model, voice, transcriber, call analysis) pointed at the n8n webhooks |
+
+Not in this repo: the agent's prompt, the exported workflow files, the dashboard and the demo data. If you're hiring and want to see the rest, email me (the address is on my profile) and I'll walk you through the whole system on a call.
+
+The code is here to read and review, not to reuse. See [LICENSE](LICENSE).
 
 © 2026 Wasil Nadeem. All rights reserved.
